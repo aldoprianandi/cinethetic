@@ -53,8 +53,8 @@
     "@fontsource/dm-serif-display": "^5.2.8",
     "@fontsource/inter-tight": "^5.2.7",
     "@fontsource/space-grotesk": "^5.2.10",
-    "react": "19.2.7",
-    "react-dom": "19.2.7",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
     "remotion": "4.0.475"
   },
   "devDependencies": {
