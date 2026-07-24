@@ -45,14 +45,14 @@
     "verify": "npm run check:public && npm run check:data && npm run test:data && npm run typecheck && npm run compositions && npm run render:demo && npm audit --audit-level=moderate"
   },
   "dependencies": {
-    "@fontsource-variable/manrope": "^5.2.8",
-    "@fontsource-variable/sora": "^5.2.8",
-    "@fontsource/archivo-black": "^5.2.8",
-    "@fontsource/barlow-condensed": "^5.2.8",
-    "@fontsource/cormorant-garamond": "^5.2.11",
-    "@fontsource/dm-serif-display": "^5.2.8",
-    "@fontsource/inter-tight": "^5.2.7",
-    "@fontsource/space-grotesk": "^5.2.10",
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource-variable/sora": "^5.3.0",
+    "@fontsource/archivo-black": "^5.3.0",
+    "@fontsource/barlow-condensed": "^5.3.0",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "@fontsource/dm-serif-display": "^5.3.0",
+    "@fontsource/inter-tight": "^5.3.0",
+    "@fontsource/space-grotesk": "^5.3.0",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "remotion": "4.0.475"
